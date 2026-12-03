@@ -1,7 +1,7 @@
 {
     "name": "opencontent/ocextensionsorder-ls",
     "description": "Opencontent Extensions order gui",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -14,6 +14,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "deprecated" },
         "ezpublish-legacy-extension-name": "ocextensionsorder"
     }
 }
